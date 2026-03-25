@@ -1,0 +1,1 @@
+-- PARTS_CATALOG DDL 
